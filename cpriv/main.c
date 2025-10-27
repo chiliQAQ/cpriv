@@ -19,7 +19,7 @@ PrivilegeInfo privileges[] = {
     {"SeImpersonatePrivilege",         0, "Token Impersonation: Use tools like RottenPotatoNG, JuicyPotato, PrintSpoofer, or RogueWinRM to escalate to SYSTEM.", ANSI_COLOR_RED, 1},
     {"SeAssignPrimaryTokenPrivilege",  0, "Token Impersonation: Use tools like RottenPotatoNG, JuicyPotato, PrintSpoofer, or RogueWinRM to escalate to SYSTEM.", ANSI_COLOR_RED, 1},
     {"SeTcbPrivilege",                 0, "Act as OS: Highly privileged; allows arbitrary token impersonation and direct SYSTEM-level actions. Equivalent to SYSTEM.", ANSI_COLOR_RED, 1},
-    {"SeBackupPrivilege",              0, "Arbitrary File Read: Read sensitive system files (e.g., SAM, SYSTEM registry hives) to extract password hashes. Requires specific tools.", ANSI_COLOR_RED, 1},
+    {"SeBackupPrivilege",              0, "Arbitrary File Read: Read sensitive system files (e.g., SAM, SYSTEM registry hives) to extract password hashes. Requires specific tools.\n   https://github.com/k4sth4/SeBackupPrivilege", ANSI_COLOR_RED, 1},
     {"SeRestorePrivilege",             0, "Arbitrary File Write: Overwrite critical system files (e.g., DLL hijacking, Sticky Keys) for backdoor access. Highly dangerous.\n    https://github.com/gtworek/PSBits/blob/master/Misc/EnableSeRestorePrivilege.ps1", ANSI_COLOR_RED, 0}, // Special case: flag if merely present
     {"SeCreateTokenPrivilege",         0, "Create Token: Create new access tokens. Can be combined with other privileges for impersonation or session hijacking.", ANSI_COLOR_RED, 1},
     {"SeLoadDriverPrivilege",          0, "Load Drivers: Load unsigned/malicious kernel drivers for full kernel control and SYSTEM access. Highly dangerous.", ANSI_COLOR_RED, 1},
