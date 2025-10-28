@@ -69,4 +69,3 @@ if (-not $vulnerabilityFoundRed -and -not $vulnerabilityFoundYellow) {
     Write-Host "  (Note: This check is specific to a set of common privileges and does not rule out other forms of privilege escalation or other vulnerabilities.)"
 }
     Write-Host "`n    Hack happy.`n   Exploit reference https://book.hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/access-tokens.html"
-}
